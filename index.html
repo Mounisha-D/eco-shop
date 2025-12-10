@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <h2 class="logo">Eco Shop</h2>
+    </div>
+
+    <ul class="nav-links">
+      <li>About</li>
+      <li>Giving</li>
+      <li>Shop</li>
+      <li>Proud</li>
+    </ul>
+
+    <div class="nav-right">
+      <input type="text" placeholder="Search..." class="search-box">
+      <div class="cart-box">🛒 <span id="cartCount">0</span></div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="top-header">
+    <h2>Shop environment <br> friendly quality goods</h2>
+  </header>
+
+  <!-- FILTER BUTTONS -->
+  <div class="tabs">
+    <button class="tab-button active" data-category="all">All Products</button>
+    <button class="tab-button" data-category="bamboo">Bamboo</button>
+    <button class="tab-button" data-category="plant">Plant-based</button>
+    <button class="tab-button" data-category="toothpaste">Toothpaste</button>
+    <button class="tab-button" data-category="floss">Floss</button>
+
+    <button class="filter-toggle">Filters ⌵</button>
+  </div>
+
+  <!-- Dropdown Filter Panel -->
+  <div class="filter-panel" id="filterPanel">
+    <h4>Sort Products</h4>
+    <button class="sort-btn" data-sort="low-high">Price: Low → High</button>
+    <button class="sort-btn" data-sort="high-low">Price: High → Low</button>
+  </div>
+
+  <!-- PRODUCT GRID -->
+  <div class="product-grid" id="productGrid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
